@@ -141,11 +141,11 @@ canvas{max-height:160px!important}
       <h1>ภาพรวมธุรกิจ — ธันวาคม 2569</h1>
       <p>ข้อมูลอัพเดทอัตโนมัติทุกเช้า · 203 สาขา · 4 RM · 15 DM</p>
       <div class="hero-kpis">
-        <div class="hero-kpi"><div class="hk-val">0.2M</div><div class="hk-lab">ยอดขาย MTD (฿)</div></div>
-        <div class="hero-kpi"><div class="hk-val">4%</div><div class="hk-lab">vs เป้า MTD</div></div>
-        <div class="hero-kpi"><div class="hk-val">6.3M</div><div class="hk-lab">Projected (฿)</div></div>
-        <div class="hero-kpi"><div class="hk-val">-96.5%</div><div class="hk-lab">YoY Projected</div></div>
-        <div class="hero-kpi"><div class="hk-val">29.36%</div><div class="hk-lab">GP%</div></div>
+        <div class="hero-kpi"><div class="hk-val">0.7M</div><div class="hk-lab">ยอดขาย MTD (฿)</div></div>
+        <div class="hero-kpi"><div class="hk-val">14%</div><div class="hk-lab">vs เป้า MTD</div></div>
+        <div class="hero-kpi"><div class="hk-val">21.3M</div><div class="hk-lab">Projected (฿)</div></div>
+        <div class="hero-kpi"><div class="hk-val">-88.3%</div><div class="hk-lab">YoY Projected</div></div>
+        <div class="hero-kpi"><div class="hk-val">29.42%</div><div class="hk-lab">GP%</div></div>
       </div>
     </div>
     <div class="hero-right">
@@ -161,7 +161,7 @@ canvas{max-height:160px!important}
     <div class="kpi-row2">
       <div class="kc" style="border-color:#8b5cf6">
         <div class="kc-lbl">Daily Run Rate</div>
-        <div class="kc-val" id="k-run">฿0.20M</div>
+        <div class="kc-val" id="k-run">฿0.69M</div>
         <div class="kc-sub">เฉลี่ย/วัน</div>
       </div>
       <div class="kc" style="border-color:#14b8a6">
@@ -195,12 +195,12 @@ canvas{max-height:160px!important}
         <div class="skpi-grid">
           <div class="skpi">
             <div class="skpi-label">ยอดขาย MTD</div>
-            <div class="skpi-val">0.2M</div>
+            <div class="skpi-val">0.7M</div>
             <div class="skpi-sub pos">▲ 109% vs เป้า</div>
           </div>
           <div class="skpi">
             <div class="skpi-label">Projected เต็มเดือน</div>
-            <div class="skpi-val">6.3M</div>
+            <div class="skpi-val">21.3M</div>
             <div class="skpi-sub pos">▲ +15.8% YoY</div>
           </div>
           <div class="skpi">
@@ -329,10 +329,10 @@ canvas{max-height:160px!important}
 <script>
 // RM data from sales dashboard
 const RM_DATA = [
-  {name:'จริยา รัตนติน', stores:50, sales:56076, proj:1738356, yoy:-97.1, pct:3.9},
-  {name:'จินตนา อินทะเสโน', stores:58, sales:56660, proj:1756460, yoy:-96.5, pct:3.9},
-  {name:'ฐานพัฒน์ แสงจง', stores:36, sales:26835, proj:831885, yoy:-96.0, pct:4.7},
-  {name:'สุพรรษา นามตาปี', stores:59, sales:63919, proj:1981489, yoy:-96.2, pct:4.3}
+  {name:'จริยา รัตนติน', stores:50, sales:179586, proj:5567166, yoy:-90.9, pct:12.6},
+  {name:'จินตนา อินทะเสโน', stores:58, sales:189569, proj:5876639, yoy:-88.2, pct:13.0},
+  {name:'ฐานพัฒน์ แสงจง', stores:36, sales:100028, proj:3100868, yoy:-84.9, pct:17.4},
+  {name:'สุพรรษา นามตาปี', stores:59, sales:217930, proj:6755830, yoy:-86.9, pct:14.6}
 ];
 
 // Populate RM table
@@ -357,7 +357,7 @@ RM_DATA.forEach(r=>{
 
 // Trend chart — 2026 vs 2025
 const months = ['ม.ค.','ก.พ.','มี.ค.','เม.ย.','พ.ค.','มิ.ย.','ก.ค.','ส.ค.','ก.ย.','ต.ค.','พ.ย.','ธ.ค.'];
-const m26vals = [133.8,119.0,122.1,129.6,135.7,122.0,126.5,128.5,121.9,131.6,120.3,0.2];   // ธ.ค. = MTD
+const m26vals = [133.8,119.0,122.1,129.6,135.7,122.0,126.5,128.5,121.9,131.6,120.3,0.7];   // ธ.ค. = MTD
 const m25vals = [132.3,110.1,122.3,127.2,129.6,113.0,126.4,125.9,122.8,127.7,130.1,182.9];   // ธ.ค. 2025 full month
 
 new Chart(document.getElementById('cTrend'),{
